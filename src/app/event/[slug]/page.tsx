@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { skipOptimization } from "@/lib/images";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
@@ -158,7 +159,8 @@ export default async function EventPage({ params }: PageProps) {
             src={event.image}
             alt=""
             fill
-            sizes="100vw"
+            unoptimized={skipOptimization(event.image)}
+            sizes="(min-width: 1200px) 1200px, 100vw"
             priority
             className="object-cover"
           />

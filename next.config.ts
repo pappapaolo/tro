@@ -5,6 +5,11 @@ const nextConfig: NextConfig = {
     root: __dirname,
   },
   images: {
+    // Every width/format/expiry is a billed transformation. Keep few widths and
+    // cache each result for 31 days (event images don't change in place).
+    deviceSizes: [640, 1080, 1920],
+    imageSizes: [96, 256],
+    minimumCacheTTL: 2678400,
     remotePatterns: [
       { protocol: "https", hostname: "**.teatroallascala.org" },
       { protocol: "https", hostname: "**.piccoloteatro.org" },

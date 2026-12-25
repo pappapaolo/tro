@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { skipOptimization } from "@/lib/images";
 import Link from "next/link";
 import type { Event } from "@/lib/types";
 import { CATEGORIES } from "@/lib/types";
@@ -74,6 +75,7 @@ export default function EventCard({ event }: Props) {
             src={event.image}
             alt=""
             fill
+            unoptimized={skipOptimization(event.image)}
             sizes="(min-width:1200px) 33vw, (min-width:768px) 50vw, 100vw"
             className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
           />
