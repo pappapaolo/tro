@@ -21,6 +21,7 @@ export default function Nav() {
             width={600}
             height={267}
             priority
+            unoptimized
             sizes="(min-width: 640px) 80px, 70px"
             // The logo is a black wordmark + red dot on transparency, so it
             // vanishes on a dark header. invert flips the black to white; the

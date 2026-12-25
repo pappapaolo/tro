@@ -26,6 +26,7 @@ export default function EventGrid({ events, emptyHint, emptyCategory }: Props) {
           alt={illustration.alt}
           width={320}
           height={320}
+          unoptimized
           className="w-[260px] h-auto sm:w-[300px]"
         />
         <p className="text-(--color-muted) max-w-md">

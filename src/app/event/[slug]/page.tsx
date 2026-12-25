@@ -169,6 +169,7 @@ export default async function EventPage({ params }: PageProps) {
             src={illustrationForCategory(event.category).src}
             alt={illustrationForCategory(event.category).alt}
             fill
+            unoptimized
             sizes="100vw"
             priority
             className="object-contain p-10 sm:p-16"

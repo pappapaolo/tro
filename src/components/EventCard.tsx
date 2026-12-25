@@ -84,6 +84,7 @@ export default function EventCard({ event }: Props) {
             src={fallback.src}
             alt={fallback.alt}
             fill
+            unoptimized
             sizes="(min-width:1200px) 33vw, (min-width:768px) 50vw, 100vw"
             className="object-contain p-10 transition-transform duration-300 group-hover:scale-[1.04]"
           />
